@@ -10,7 +10,7 @@
 @theme {
   --font-sans: "U001", "Avenir Next", "Figtree", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  --font-mono: "Berkeley Mono", "AnkaCoder", ui-monospace, SFMono-Regular, Menlo, Monaco,
+  --font-mono: "OpenMono SemiCondensed", "Berkeley Mono", "AnkaCoder", ui-monospace, SFMono-Regular, Menlo, Monaco,
     Consolas, "Liberation Mono", "Courier New", monospace;
 
   --color-primary-50: var(--color-stone-50);
@@ -108,6 +108,70 @@
     @apply max-w-full max-h-full object-contain bg-white;
   }
 
+
+  @font-face {
+    font-family: "OpenMono SemiCondensed";
+    font-weight: 400;
+    font-style: normal;
+    src: url(../fonts/OpenMono-SemiCondensed.woff2) format("woff2");
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "OpenMono SemiCondensed";
+    font-weight: 400;
+    font-style: italic;
+    src: url(../fonts/OpenMono-SemiCondensedItalic.woff2) format("woff2");
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "OpenMono SemiCondensed";
+    font-weight: 500;
+    font-style: normal;
+    src: url(../fonts/OpenMono-SemiCondensedMedium.woff2) format("woff2");
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "OpenMono SemiCondensed";
+    font-weight: 500;
+    font-style: italic;
+    src: url(../fonts/OpenMono-SemiCondensedMediumItalic.woff2) format("woff2");
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "OpenMono SemiCondensed";
+    font-weight: 600;
+    font-style: normal;
+    src: url(../fonts/OpenMono-SemiCondensedSemiBold.woff2) format("woff2");
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "OpenMono SemiCondensed";
+    font-weight: 600;
+    font-style: italic;
+    src: url(../fonts/OpenMono-SemiCondensedSemiBoldItalic.woff2) format("woff2");
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "OpenMono SemiCondensed";
+    font-weight: 700;
+    font-style: normal;
+    src: url(../fonts/OpenMono-SemiCondensedBold.woff2) format("woff2");
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "OpenMono SemiCondensed";
+    font-weight: 700;
+    font-style: italic;
+    src: url(../fonts/OpenMono-SemiCondensedBoldItalic.woff2) format("woff2");
+    font-display: swap;
+  }
 
   @font-face {
     font-family: U001;
