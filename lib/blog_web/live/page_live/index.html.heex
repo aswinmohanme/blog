@@ -40,13 +40,16 @@
       <p class="mt-6">Problems I care about</p>
       <ul class="list-disc flex flex-col gap-3 mt-3 pl-6">
         <li>
-          <strong class="font-bold">Moving money is slow</strong>: Cross-border and domestic payments should not take more time to settle than a suitcase full of cash on a flight.
+          <strong class="font-bold">□ More than 50% of ERP implmentations fail</strong>: Organizations spend tremendous amount of money and effort on digital transformations. Inflexible software and bad implementation partners are the cause.
         </li>
         <li>
-          <strong class="font-bold">Access to clean, safe and abudant energy</strong>: Humans should have access to almost-free, abundant and clean energy. Nuclear might be an answer.
+          <strong class="font-bold">□ Access to clean, safe and abudant energy</strong>: Humans should have access to almost-free, abundant and clean energy. Nuclear might be an answer.
         </li>
         <li>
-          <strong class="font-bold">Reversing climate change</strong>: Climate change is here, we missed the boat to stop it, we should be looking for ways to reverse it.
+          <strong class="font-bold">□ Reversing climate change</strong>: Climate change is here, we missed the boat to stop it, we should be looking for ways to reverse it.
+        </li>
+        <li>
+          <strong class="font-bold">  ☑ Moving money is slow</strong>: Cross-border and domestic payments should not take more time to settle than a suitcase full of cash on a flight. Solved by <a href="https://column.com/stablecoins/">Column Bank and stablecoints.</a>.
         </li>
       </ul>
       <p class="mt-6">Collections</p>
@@ -121,13 +124,13 @@
           <.link navigate={~p"/#{post.id}"}>
             <h3 class="font-bold">
               <span :if={post.rating > 0} class="mr-1 text-yellow-600">
-                <%= String.duplicate("&", post.rating) %>
+                {String.duplicate("&", post.rating)}
               </span>
-              <%= post.title %>
+              {post.title}
             </h3>
           </.link>
           <p class="text-primary-600 mt-2">
-            <%= post.description %>
+            {post.description}
           </p>
         </div>
       <% end %>
@@ -152,7 +155,7 @@
             @selected_tag == tag &&
               "!text-primary-900 border-yellow-300 bg-yellow-100 hover:bg-yellow-100"
           ]}>
-            <%= tag %>
+            {tag}
           </p>
         </.link>
       <% end %>
@@ -164,16 +167,16 @@
             <h3 class="font-bold">
               <span :if={Posts.draft?(post)} class="text-yellow-600">@️</span>
               <span :if={post.rating > 0} class="mr-1 text-yellow-600">
-                <%= String.duplicate("&", post.rating) %>
+                {String.duplicate("&", post.rating)}
               </span>
-              <%= post.title %>
+              {post.title}
             </h3>
           </.link>
           <p class="text-primary-600 mt-2">
             <span class="bg-primary-100  mr-2 py-0.5 pr-0 pl-2 text-sm">
-              <%= format_published_date(post.date) %>
+              {format_published_date(post.date)}
             </span>
-            <%= post.description %>
+            {post.description}
           </p>
         </div>
       <% end %>
